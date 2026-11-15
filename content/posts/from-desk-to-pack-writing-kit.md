@@ -1,7 +1,7 @@
 ---
 title: "From desk to pack: assembling a reusable local AI writing kit"
 date: 2026-10-25T23:15:20+05:30
-draft: false
+draft: true
 slug: "from-desk-to-pack-writing-kit"
 tags: ["local-ai", "kit", "workflow", "ollama"]
 description: "Turn a 16 GB Mac mini writing desk into a reusable kit: folder layout, askai prompts, deslop gates, claims QA, and /go/ affiliate stubs — without shipping AI slop."

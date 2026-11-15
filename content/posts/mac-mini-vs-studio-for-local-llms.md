@@ -44,7 +44,7 @@ The value proposition hinges on whether you need 16 GB or 32+ GB for your specif
 ## Conclusion
 If your workload stays on small quantised models with modest context, a base M4 Mac mini is often enough, and cheaper to start. Once you need longer contexts, multi-service stacks, or weights that push past comfortable free MB, buy memory headroom first; Apple Silicon RAM is not upgradable later.
 
-## Next steps (allow-listed)
+## Next steps
 - Compare current mini configs: [Mac mini M4 16 GB](/go/mac-mini-m4-16gb/), [24 GB](/go/mac-mini-m4-24gb/), [32 GB](/go/mac-mini-m4-32gb/).
 - If you already know you need Studio-class memory: [Mac mini M4 Pro 48 GB](/go/mac-mini-m4-pro-48gb/) or [64 GB](/go/mac-mini-m4-pro-64gb/) as the high-RAM path on the mini line (verify live Apple SKUs before purchase).
 - Desk companion posts: [When to upgrade 16 GB → 32 GB](/posts/when-to-upgrade-16gb-to-32gb-local-llm/), [M4 16 vs 24 GB](/posts/mac-mini-m4-16gb-vs-24gb-local-llm/), [Best Mac mini for local LLMs](/posts/best-mac-mini-for-local-llms/).

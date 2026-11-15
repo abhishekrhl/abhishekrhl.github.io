@@ -1,7 +1,7 @@
 ---
 title: "Pack audio inventory checklist — wav ↔ soft-cite alignment before dry Hugo"
 date: 2026-10-25T23:42:48+05:30
-draft: false
+draft: true
 slug: "pack-audio-inventory-checklist"
 tags: ["audio", "qa", "hugo"]
 description: "This is article 19 in a local-AI workflow series on a 16 GB Apple silicon Mac mini."

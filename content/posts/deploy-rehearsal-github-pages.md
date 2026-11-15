@@ -1,7 +1,7 @@
 ---
 title: "Deploy rehearsal notes — what a human does on GitHub Pages after sign-off"
 date: 2026-10-25T23:42:48+05:30
-draft: false
+draft: true
 slug: "deploy-rehearsal-github-pages"
 tags: ["github-pages", "publish", "hugo"]
 description: "This is article 23 in a local-AI affiliate series."

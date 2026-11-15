@@ -53,7 +53,7 @@ If Ollama errors on load or the Mac goes sticky, act before swap snowballs. Run 
 
 Operating a local AI stack on a 16 GB Mac mini is a budgeting problem, not a heroics problem. Stay inside the Go / Caution rows above, confirm with `ollama ps`, and only then widen context. Apple soldered unified memory on these minis, more RAM means buying a higher factory config (32 GB / 64 GB class), not a later upgrade. For hardware shopping and dock/SSD offload options already on the allow-list:
 
-- [Mac mini M4 32 GB search](/go/mac-mini-m4-32gb/) (affiliate stub: confirm ASIN before heavy spend)
+- [Mac mini M4 32 GB search](/go/mac-mini-m4-32gb/)
 - [UGREEN Mac mini dock + NVMe](/go/ugreen-mac-mini-dock/) (affiliate): parks model libraries off the internal SSD
 - [Samsung T7 Shield](/go/samsung-t7-shield/) (affiliate): portable offload when a full dock is overkill
 - Free desk checklist: [/go/checklist/](/go/checklist/)

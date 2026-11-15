@@ -1,7 +1,7 @@
 ---
 title: "Quiet local AI writing desk on Apple silicon"
 date: 2026-10-25T23:15:20+05:30
-draft: false
+draft: true
 slug: "quiet-local-ai-writing-desk"
 tags: ["local-ai", "apple-silicon", "ollama", "16gb"]
 description: "How a 16 GB Mac mini runs a quiet local writing desk: one model at a time, Ollama + Hugo, human rewrite gates, and disclosed /go/ affiliate links."

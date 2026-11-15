@@ -1,5 +1,5 @@
 ---
-title: "mac-mini-m4-16gb-vs-24gb-local-llm"
+title: "Mac mini M4 16 GB vs 24 GB for Local LLMs"
 date: 2026-10-26T10:53:38+05:30
 draft: false
 slug: "mac-mini-m4-16gb-vs-24gb-local-llm"
@@ -11,7 +11,7 @@ description: "Local AI desk note — quality-gated draft."
 
 On a 16 GB Mac mini M4, a Qwen-class ~9B Q4 tag plus Hugo mid-build often leaves the compressor working overtime. This buyer note compares **16 GB vs 24 GB** unified memory for local LLMs, what fits, what headroom 24 GB actually buys, and why neither config lets you “upgrade RAM later” (Apple silicon memory is soldered at purchase).
 
-Shopping stubs (allow-list only): [Mac mini M4 16 GB](/go/mac-mini-m4-16gb/), [Mac mini M4 24 GB](/go/mac-mini-m4-24gb/), [Mac mini M4 32 GB](/go/mac-mini-m4-32gb/), UK mirrors [16 GB UK](/go/mac-mini-m4-16gb-uk/), [24 GB UK](/go/mac-mini-m4-24gb-uk/). No Apple list prices are quoted here. Check Apple's [India](https://www.apple.com/in/shop/buy-mac/mac-mini) or [UK](https://www.apple.com/uk/shop/buy-mac/mac-mini) store or an authorised reseller on the day you buy.
+Where to buy: [Mac mini M4 16 GB](/go/mac-mini-m4-16gb/), [Mac mini M4 24 GB](/go/mac-mini-m4-24gb/), [Mac mini M4 32 GB](/go/mac-mini-m4-32gb/), UK mirrors [16 GB UK](/go/mac-mini-m4-16gb-uk/), [24 GB UK](/go/mac-mini-m4-24gb-uk/). No Apple list prices are quoted here. Check Apple's [India](https://www.apple.com/in/shop/buy-mac/mac-mini) or [UK](https://www.apple.com/uk/shop/buy-mac/mac-mini) store or an authorised reseller on the day you buy.
 
 Related: [RAM × model matrix (16 GB Ollama)](/posts/ram-model-matrix-16gb-ollama/), [When to upgrade 16 GB → 32 GB](/posts/when-to-upgrade-16gb-to-32gb-local-llm/), [Best Mac mini for local LLMs](/posts/best-mac-mini-for-local-llms/), [llama.cpp quant choices on 16 GB](/posts/llama-cpp-quant-choices-16gb/), [Quiet desk checklist](/posts/quiet-desk-checklist-16gb/).
 

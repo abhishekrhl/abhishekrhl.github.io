@@ -1,7 +1,7 @@
 ---
 title: "Human publish gate — pack map before any public push"
 date: 2026-10-25T23:42:48+05:30
-draft: false
+draft: true
 slug: "human-publish-gate"
 tags: ["publish", "qa", "github-pages"]
 description: "This is article 21 in a local-AI affiliate series."

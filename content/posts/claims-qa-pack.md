@@ -1,7 +1,7 @@
 ---
 title: "Claims QA Pack — verifying worksheets before any public ship"
 date: 2026-10-25T23:42:48+05:30
-draft: false
+draft: true
 slug: "claims-qa-pack"
 tags: ["qa", "claims", "local-ai"]
 description: "In our local AI deployment workflow, moving from raw generation to public release requires a strict gatekeeping step. This is the thirteenth entry in the ser…"

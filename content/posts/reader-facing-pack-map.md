@@ -1,7 +1,7 @@
 ---
 title: "Reader-facing pack map — articles + audio inventory as publish gate"
 date: 2026-10-25T23:42:48+05:30
-draft: false
+draft: true
 slug: "reader-facing-pack-map"
 tags: ["publish", "pack", "qa"]
 description: "This is article 20 in the local-AI series."

@@ -1,5 +1,5 @@
 ---
-title: "best-external-ssd-for-ollama-models-uk"
+title: "Best External SSD for Ollama Models on a Mac mini (UK)"
 date: 2026-10-26T10:48:34+05:30
 draft: false
 slug: "best-external-ssd-for-ollama-models-uk"
@@ -11,7 +11,7 @@ description: "Local AI desk note — quality-gated draft."
 
 Your 16 GB unified memory fills once a quantised ~7–9B model is resident, and any weight reload that crawls across a slow USB path stalls tokens while the OS compresses or swaps. This UK buyer note picks a **model-store** drive for Ollama/GGUF libraries, T7 Shield vs T9-class portable vs Thunderbolt dock NVMe, not which brand looks nicest on a desk photo.
 
-Affiliate links use the site allow-list only ([Samsung T7 Shield UK](/go/samsung-t7-shield-uk/), [UGREEN Mac mini dock UK](/go/ugreen-mac-mini-dock-uk/), [Satechi hub UK](/go/satechi-mac-mini-hub-uk/), [ACASIS dual NVMe](/go/acasis-dual-nvme/), [T7 Shield IN](/go/samsung-t7-shield/)). UK Associates tags are still stubs where noted; commission possible when tags activate. Analysis stays Go / Caution / No-Go on sustained read for weight loads.
+Affiliate links ([Samsung T7 Shield UK](/go/samsung-t7-shield-uk/), [UGREEN Mac mini dock UK](/go/ugreen-mac-mini-dock-uk/), [Satechi hub UK](/go/satechi-mac-mini-hub-uk/), [ACASIS dual NVMe](/go/acasis-dual-nvme/), [T7 Shield IN](/go/samsung-t7-shield/)). UK Associates tags are still stubs where noted; commission possible when tags activate. Analysis stays Go / Caution / No-Go on sustained read for weight loads.
 
 Related: [Mac mini dock vs T7 for models](/posts/mac-mini-dock-vs-t7-for-models/), [UGREEN vs Satechi dock (M4)](/posts/ugreen-vs-satechi-dock-mac-mini-m4/), [RAM × model matrix (16 GB Ollama)](/posts/ram-model-matrix-16gb-ollama/), [Best Mac mini for local LLMs](/posts/best-mac-mini-for-local-llms/), [When to upgrade 16 GB → 32 GB](/posts/when-to-upgrade-16gb-to-32gb-local-llm/).
 
@@ -41,7 +41,7 @@ A Mac mini stand/hub with an NVMe bay (UGREEN / Satechi class) or a dual-bay enc
 
 Shopping stubs: [UGREEN Mac mini dock UK](/go/ugreen-mac-mini-dock-uk/), [Satechi hub UK](/go/satechi-mac-mini-hub-uk/), IN mirrors [UGREEN](/go/ugreen-mac-mini-dock/), [Satechi](/go/satechi-mac-mini-hub/). Confirm Thunderbolt generation against your mini’s ports. Put the **active** library on dock NVMe; leave internal SSD for macOS. Deeper dock vs T7 write-up: [dock vs T7](/posts/mac-mini-dock-vs-t7-for-models/); brand pick: [UGREEN vs Satechi](/posts/ugreen-vs-satechi-dock-mac-mini-m4/).
 
-## UK buyer checklist (no invented prices)
+## UK buyer checklist
 
 - Check Amazon UK / Currys / manufacturer stock the week you buy: UK VAT and stock swing weekly. Check a live basket before you write down a pound figure.
 - Prefer allow-listed `/go/` stubs above; UK Associates tags may be inactive until approval: links still route to the product search/ASIN.

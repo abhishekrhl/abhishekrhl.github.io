@@ -1,7 +1,7 @@
 ---
 title: "Voice abstract discipline — ≤120w scripts, Kokoro disclose, no invented claims in audio"
 date: 2026-10-25T23:42:48+05:30
-draft: false
+draft: true
 slug: "voice-abstract-discipline"
 tags: ["audio", "mlx-audio", "disclosure"]
 description: "This is article 17 in a local-AI series on the 16 GB Apple Silicon Mac mini."

@@ -11,7 +11,7 @@ description: "Thunderbolt NVMe Mac mini dock vs Samsung T7 Shield for Ollama/GGU
 
 Your 16 GB unified memory fills fast once a quantised ~8B model is resident, and any weight reload that hits a slow link turns into swap and stalled tokens. This note compares a Thunderbolt Mac mini NVMe dock (UGREEN / Satechi class) with a Samsung T7 Shield for **model stores**, load latency and sustained read, not "which brand is nicest."
 
-Affiliate links below use the site allow-list only ([UGREEN dock](/go/ugreen-mac-mini-dock/), [Satechi hub](/go/satechi-mac-mini-hub/), [T7 Shield](/go/samsung-t7-shield/)). Commission possible; analysis is still Go / Caution / No-Go on throughput.
+Affiliate links ([UGREEN dock](/go/ugreen-mac-mini-dock/), [Satechi hub](/go/satechi-mac-mini-hub/), [T7 Shield](/go/samsung-t7-shield/)). Commission possible; analysis is still Go / Caution / No-Go on throughput.
 
 Related: [Best Mac mini for local LLMs](/posts/best-mac-mini-for-local-llms/), [RAM × model matrix (16 GB Ollama)](/posts/ram-model-matrix-16gb-ollama/), [llama.cpp quant choices on 16 GB](/posts/llama-cpp-quant-choices-16gb/), [Quiet desk checklist](/posts/quiet-desk-checklist-16gb/), [Building a quiet local AI desk stack](/posts/building-quiet-local-ai-desk-stack/).
 

@@ -1,5 +1,5 @@
 ---
-title: "thunderbolt-dock-vs-usb-hub-mac-mini"
+title: "Thunderbolt Dock vs USB Hub for a Mac mini AI Desk"
 date: 2026-10-26T11:48:00+05:30
 draft: false
 slug: "thunderbolt-dock-vs-usb-hub-mac-mini"
@@ -11,7 +11,7 @@ description: "Buyer note: Thunderbolt Mac mini dock/NVMe path vs USB hub for loc
 
 A Mac mini local-AI desk usually needs **two different things**: a **hot path** for multi-GB GGUF/Ollama libraries, and **extra ports** for keyboard, mouse, and odds-and-ends. Those jobs are easy to confuse. This note separates **Thunderbolt-class Mac mini docks** (NVMe + ports) from **USB hubs** (ports only), without eGPU myths, MagSafe myths, or invented MB/s tables.
 
-Allow-list stubs: [UGREEN Mac mini dock](/go/ugreen-mac-mini-dock/), [RayCue dock](/go/raycue-mac-mini-dock/), [Satechi hub](/go/satechi-mac-mini-hub/), [Hagibis hub](/go/hagibis-mac-mini-hub/), [ACASIS dual NVMe](/go/acasis-dual-nvme/), [Anker USB-C hub](/go/anker-usb-c-hub/), [Samsung T7 Shield](/go/samsung-t7-shield/), [WD Black SN850X](/go/wd-black-sn850x/). Confirm Amazon.in stock the week you buy.
+Where to buy: [UGREEN Mac mini dock](/go/ugreen-mac-mini-dock/), [RayCue dock](/go/raycue-mac-mini-dock/), [Satechi hub](/go/satechi-mac-mini-hub/), [Hagibis hub](/go/hagibis-mac-mini-hub/), [ACASIS dual NVMe](/go/acasis-dual-nvme/), [Anker USB-C hub](/go/anker-usb-c-hub/), [Samsung T7 Shield](/go/samsung-t7-shield/), [WD Black SN850X](/go/wd-black-sn850x/). Confirm Amazon.in stock the week you buy.
 
 Related: [UGREEN vs Satechi](/posts/ugreen-vs-satechi-dock-mac-mini-m4/), [Dock vs T7](/posts/mac-mini-dock-vs-t7-for-models/), [T7 vs T9-class](/posts/samsung-t7-shield-vs-t9-for-weights/), [Accessories 2026](/posts/best-mac-mini-accessories-local-ai-2026/), [M4 Pro vs base](/posts/mac-mini-m4-pro-vs-base-for-gguf/), [Best Mac mini for local LLMs](/posts/best-mac-mini-for-local-llms/).
 
@@ -26,7 +26,7 @@ Soldered RAM ceiling still rules which models fit, see [RAM matrix](/posts/ram-m
 
 ## Role table
 
-| Need | Prefer | Allow-list call |
+| Need | Prefer | Pick |
 | :--- | :--- | :--- |
 | Active Ollama/GGUF store (frequent swaps) | Thunderbolt-class **dock/stand with NVMe bay** | [UGREEN](/go/ugreen-mac-mini-dock/), [RayCue](/go/raycue-mac-mini-dock/), [ACASIS](/go/acasis-dual-nvme/) — **Go** after one timed pull |
 | Ports only (HID, dongle, audio) | USB-C hub | [Anker](/go/anker-usb-c-hub/), [Satechi](/go/satechi-mac-mini-hub/), [Hagibis](/go/hagibis-mac-mini-hub/) — **Go** for sprawl, **not** as hot library |

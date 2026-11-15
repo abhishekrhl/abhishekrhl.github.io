@@ -1,5 +1,5 @@
 ---
-title: "mac-mini-m4-pro-vs-base-for-gguf"
+title: "Mac mini M4 vs M4 Pro for Local GGUF Models"
 date: 2026-10-26T11:34:00+05:30
 draft: false
 slug: "mac-mini-m4-pro-vs-base-for-gguf"
@@ -11,7 +11,7 @@ description: "Buyer comparison: Mac mini M4 base vs M4 Pro for local GGUF — ca
 
 Choosing a Mac mini for local GGUF (Ollama / llama.cpp) is mostly a **unified-memory** decision, not a core-count trophy hunt. This note compares **base M4** vs **M4 Pro** for a quiet local-AI desk, especially the common **16 GB** ceiling, without invented tokens/sec charts.
 
-Shopping stubs (allow-list only): [Mac mini M4 16GB](/go/mac-mini-m4-16gb/), [24GB](/go/mac-mini-m4-24gb/), [32GB](/go/mac-mini-m4-32gb/), [M4 Pro 48GB](/go/mac-mini-m4-pro-48gb/), [M4 Pro 64GB](/go/mac-mini-m4-pro-64gb/). Confirm live Amazon.in stock and configure-to-order prices on Apple's [India](https://www.apple.com/in/shop/buy-mac/mac-mini) or [UK](https://www.apple.com/uk/shop/buy-mac/mac-mini) store the week you buy. No list prices are quoted here.
+Where to buy: [Mac mini M4 16GB](/go/mac-mini-m4-16gb/), [24GB](/go/mac-mini-m4-24gb/), [32GB](/go/mac-mini-m4-32gb/), [M4 Pro 48GB](/go/mac-mini-m4-pro-48gb/), [M4 Pro 64GB](/go/mac-mini-m4-pro-64gb/). Confirm live Amazon.in stock and configure-to-order prices on Apple's [India](https://www.apple.com/in/shop/buy-mac/mac-mini) or [UK](https://www.apple.com/uk/shop/buy-mac/mac-mini) store the week you buy. No list prices are quoted here.
 
 Related: [16 GB vs 24 GB](/posts/mac-mini-m4-16gb-vs-24gb-local-llm/), [Best Mac mini for local LLMs](/posts/best-mac-mini-for-local-llms/), [RAM × model matrix](/posts/ram-model-matrix-16gb-ollama/), [When to upgrade 16→32](/posts/when-to-upgrade-16gb-to-32gb-local-llm/), [Best Mac mini accessories (2026)](/posts/best-mac-mini-accessories-local-ai-2026/), [Dock vs T7 for models](/posts/mac-mini-dock-vs-t7-for-models/).
 
@@ -32,7 +32,7 @@ If a quantised weight needs more resident memory than you have free, **extra CPU
 | I/O / Thunderbolt | Enough for dock + display desk | Often more TB bandwidth / ports class | Matters for **hot NVMe library**, not for inventing TPS |
 | Price delta | Lower entry | Premium | Pay for **memory SKU** you need, not core vanity |
 
-Allow-list configure stubs: [/go/mac-mini-m4-16gb/](/go/mac-mini-m4-16gb/), [/go/mac-mini-m4-24gb/](/go/mac-mini-m4-24gb/), [/go/mac-mini-m4-32gb/](/go/mac-mini-m4-32gb/), [/go/mac-mini-m4-pro-48gb/](/go/mac-mini-m4-pro-48gb/), [/go/mac-mini-m4-pro-64gb/](/go/mac-mini-m4-pro-64gb/). Editorial silicon overview: [/go/apple-silicon/](/go/apple-silicon/). Runners: [/go/ollama/](/go/ollama/), [/go/llama-cpp/](/go/llama-cpp/).
+Configurations: [/go/mac-mini-m4-16gb/](/go/mac-mini-m4-16gb/), [/go/mac-mini-m4-24gb/](/go/mac-mini-m4-24gb/), [/go/mac-mini-m4-32gb/](/go/mac-mini-m4-32gb/), [/go/mac-mini-m4-pro-48gb/](/go/mac-mini-m4-pro-48gb/), [/go/mac-mini-m4-pro-64gb/](/go/mac-mini-m4-pro-64gb/). Editorial silicon overview: [/go/apple-silicon/](/go/apple-silicon/). Runners: [/go/ollama/](/go/ollama/), [/go/llama-cpp/](/go/llama-cpp/).
 
 ## 16 GB desks: when Pro cores are a poor spend
 

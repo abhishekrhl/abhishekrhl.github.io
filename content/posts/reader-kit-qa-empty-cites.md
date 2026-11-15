@@ -1,7 +1,7 @@
 ---
 title: "Reader Kit QA — empty cites, thin KEEP gates, and local dry builds"
 date: 2026-10-25T23:42:48+05:30
-draft: false
+draft: true
 slug: "reader-kit-qa-empty-cites"
 tags: ["qa", "hugo", "local-ai"]
 description: "These thresholds filter out brevity that sacrifices clarity. A draft meeting length requirements but lacking nuance still fails. These numeric baselines prov…"

@@ -1,7 +1,7 @@
 ---
 title: "Kokoro TTS disclosure footer on a 16 GB Mac mini"
 date: 2026-10-25T23:42:48+05:30
-draft: false
+draft: true
 slug: "kokoro-tts-disclosure-footer"
 tags: ["audio", "disclosure", "kokoro"]
 description: "On a 16 GB Mac Mini running Ollama, I recently hit a wall trying to serve Kokoro TTS without triggering YouTube's 'Altered Content' flag. Here is the exact f…"

@@ -1,7 +1,7 @@
 ---
 title: "Hugo `/go/` Link Patterns for Buyer Posts"
 date: 2026-10-27T20:34:05+05:30
-draft: false
+draft: true
 slug: "go-links-pattern-for-buyer-posts"
 tags: ["local-ai", "apple-silicon", "ollama"]
 description: "Local AI desk note — quality-gated draft."

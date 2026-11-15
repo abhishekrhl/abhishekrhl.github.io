@@ -12,7 +12,7 @@ affiliate: true
 
 On a 16 GB Mac mini, model **reload** time often hurts more than raw chat tokens/sec. This note compares **UGREEN-class vs Satechi-class** Mac mini docks/hubs for a quiet local-AI desk, NVMe (or fast enclosure) path, Thunderbolt vs USB realities, and fan/noise honesty, without invented benches or fake “we physically tested every SKU” claims.
 
-Allow-list shopping: {{< aff slug="ugreen-mac-mini-dock" text="UGREEN Mac mini dock" >}}, {{< aff slug="satechi-mac-mini-hub" text="Satechi Mac mini hub" >}}. Related storage call: [dock vs Samsung T7 for model stores](/posts/mac-mini-dock-vs-t7-for-models/). RAM fit: [RAM × model matrix](/posts/ram-model-matrix-16gb-ollama/).
+Where to buy: {{< aff slug="ugreen-mac-mini-dock" text="UGREEN Mac mini dock" >}}, {{< aff slug="satechi-mac-mini-hub" text="Satechi Mac mini hub" >}}. Related storage call: [dock vs Samsung T7 for model stores](/posts/mac-mini-dock-vs-t7-for-models/). RAM fit: [RAM × model matrix](/posts/ram-model-matrix-16gb-ollama/).
 
 ## What this comparison is (and is not)
 
@@ -40,7 +40,7 @@ Many UGREEN Mac mini stands/docks sell with an NVMe bay or a clear fast-enclosur
 
 **Caution when:** the specific SKU is USB-only, uses a weak bridge that folds on long sequential reads, or the stand blocks the mini’s intake more than you like. Confirm ports against your M4 mini (Thunderbolt / USB-C layout).
 
-CTA: {{< aff slug="ugreen-mac-mini-dock" text="UGREEN Mac mini dock" >}}. UK stub without Associates tag: `/go/ugreen-mac-mini-dock-uk/` if you need it later.
+CTA: {{< aff slug="ugreen-mac-mini-dock" text="UGREEN Mac mini dock" >}}.
 
 ## Satechi-class: often cleaner desk, watch the storage story
 

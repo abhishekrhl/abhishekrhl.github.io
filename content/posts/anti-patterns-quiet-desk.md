@@ -1,7 +1,7 @@
 ---
 title: "Anti-patterns on a quiet desk — night renders, thermal thrash, and what local AI must never do"
 date: 2026-10-25T23:15:20+05:30
-draft: false
+draft: true
 slug: "anti-patterns-quiet-desk"
 tags: ["local-ai", "anti-patterns", "freqtrade", "16gb"]
 description: "Quiet-desk anti-patterns on a 16 GB Mac mini: overlapping Ollama and overnight video, swap thrash, and why local AI never writes trading or medical advice."

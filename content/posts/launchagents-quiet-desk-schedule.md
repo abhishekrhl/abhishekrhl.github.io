@@ -1,7 +1,7 @@
 ---
 title: "LaunchAgents and the quiet desk schedule — keeping Ollama, overnight video, and Freqtrade in their lanes"
 date: 2026-10-25T23:15:20+05:30
-draft: false
+draft: true
 slug: "launchagents-quiet-desk-schedule"
 tags: ["local-ai", "launchagents", "freqtrade"]
 description: "Practical local-AI notes for a 16 GB Apple silicon Mac mini — affiliate links disclosed."

@@ -1,7 +1,7 @@
 ---
 title: "Pre-push human sign-off card"
 date: 2026-10-25T23:42:48+05:30
-draft: false
+draft: true
 slug: "pre-push-human-sign-off-card"
 tags: ["publish", "qa", "disclosure"]
 description: "This is article 27 in the local-AI series."

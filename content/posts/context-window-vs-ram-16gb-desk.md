@@ -62,4 +62,4 @@ If the system becomes unresponsive or generates errors, check `ollama ps` for hi
 
 ## Disclosure
 
-This guide reflects local testing on Apple Silicon hardware. No affiliate fees apply. Links use only `/go/` slugs from `links.csv`. Do not interpret this as financial or technical advice for production environments.
+This guide reflects local testing on Apple Silicon hardware. No affiliate fees apply. Do not interpret this as financial or technical advice for production environments.

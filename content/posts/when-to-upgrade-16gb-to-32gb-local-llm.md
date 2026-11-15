@@ -4,14 +4,14 @@ date: 2026-10-26T09:53:45+05:30
 draft: false
 slug: "when-to-upgrade-16gb-to-32gb-local-llm"
 tags: ["local-ai", "apple-silicon", "ollama", "buyer-guides"]
-description: "When a 32 GB Mac mini config is worth it for local LLMs — soldered RAM, concurrent Hugo+Ollama, context pressure. Allow-list links only."
+description: "When a 32 GB Mac mini config is worth it for local LLMs — soldered RAM, concurrent Hugo+Ollama, context pressure."
 ---
 
 > **Affiliate disclosure:** Some links are affiliate links. As an Amazon Associate I earn from qualifying purchases. See [Disclosure](/disclosure/). AI-assisted drafting runs on a local Ollama desk; a human still gates claims before public ship.
 
 On a 16 GB Mac mini, swap often shows up before you “need a bigger model.” This note is a buyer decision for **when a 32 GB config is worth it** for local LLMs, concurrent Hugo + Ollama + Freqtrade `dry_run`, context length pressure, and the hard rule that Apple silicon unified memory is **soldered at purchase** (you configure RAM when you buy; you do not socket-upgrade later).
 
-Shopping stubs (allow-list only): [Mac mini M4 16 GB](/go/mac-mini-m4-16gb/), [Mac mini M4 32 GB](/go/mac-mini-m4-32gb/). No Apple list prices invented here, check Apple or the search stub on the day you buy.
+Where to buy: [Mac mini M4 16 GB](/go/mac-mini-m4-16gb/), [Mac mini M4 32 GB](/go/mac-mini-m4-32gb/). Check the price with Apple or Amazon on the day you buy.
 
 Related: [RAM × model matrix (16 GB Ollama)](/posts/ram-model-matrix-16gb-ollama/), [Mac mini dock vs T7 for models](/posts/mac-mini-dock-vs-t7-for-models/), [llama.cpp quant choices on 16 GB](/posts/llama-cpp-quant-choices-16gb/), [Quiet desk checklist](/posts/quiet-desk-checklist-16gb/), [Best Mac mini for local LLMs](/posts/best-mac-mini-for-local-llms/).
 

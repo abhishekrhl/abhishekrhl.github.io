@@ -1,7 +1,7 @@
 ---
 title: "Human rewrite before you publish — disclosure, Hugo, and /go/ redirects on a 16 GB desk"
 date: 2026-10-25T23:42:48+05:30
-draft: false
+draft: true
 slug: "human-rewrite-before-publish"
 tags: ["hugo", "disclosure", "affiliate", "16gb"]
 description: "Even sophisticated local models via Ollama lack the nuance required for trustworthy public consumption. A model might generate a coherent paragraph that conf…"

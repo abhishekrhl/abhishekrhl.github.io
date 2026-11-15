@@ -1,7 +1,7 @@
 ---
 title: "Post-push smoke log — verify /go/ hits without a second deploy"
 date: 2026-10-25T23:42:48+05:30
-draft: false
+draft: true
 slug: "post-push-smoke-log"
 tags: ["qa", "github-pages", "affiliate"]
 description: "In my workflow on the 16 GB Apple silicon Mac mini, \"deployment\" often carries too much weight. It implies code commits, build triggers, container rebuilds, …"

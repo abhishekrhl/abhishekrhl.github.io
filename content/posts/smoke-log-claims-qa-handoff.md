@@ -1,7 +1,7 @@
 ---
 title: "Smoke-log to claims QA handoff — when a green /go/ hit still needs a human worksheet"
 date: 2026-10-25T23:42:48+05:30
-draft: false
+draft: true
 slug: "smoke-log-claims-qa-handoff"
 tags: ["qa", "claims", "affiliate"]
 description: "Disclosure: This article contains affiliate links. If you click through and make a purchase, I may receive a small commission at no extra cost to you."

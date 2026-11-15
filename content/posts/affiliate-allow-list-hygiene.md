@@ -1,7 +1,7 @@
 ---
 title: "Affiliate allow-list hygiene — links.csv, /go/ redirects, and rejecting invented slugs"
 date: 2026-10-25T23:15:20+05:30
-draft: false
+draft: true
 slug: "affiliate-allow-list-hygiene"
 tags: ["affiliate", "hugo", "go-redirects"]
 description: "Practical local-AI notes for a 16 GB Apple silicon Mac mini — affiliate links disclosed."

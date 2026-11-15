@@ -1,7 +1,7 @@
 ---
 title: "Claims sign-off for local-AI stack on Apple silicon"
 date: 2026-10-25T23:42:48+05:30
-draft: false
+draft: true
 slug: "claims-sign-off-apple-silicon"
 tags: ["claims", "qa", "apple-silicon"]
 description: "This is article 22 in the local-AI series."

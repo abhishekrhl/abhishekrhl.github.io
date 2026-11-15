@@ -1,7 +1,7 @@
 ---
 title: "From dry Hugo build to first GitHub Pages push: what the agent leaves behind"
 date: 2026-10-25T23:42:48+05:30
-draft: false
+draft: true
 slug: "dry-hugo-to-github-pages-push"
 tags: ["hugo", "github-pages", "publish"]
 description: "This article is part of a local-AI series on 16 GB Apple Silicon. We may earn commissions from links (GitHub Pages, Ollama, hardware) at no extra cost. Your …"
